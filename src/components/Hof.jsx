@@ -34,7 +34,7 @@ export default function Hof() {
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-5 xl:grid-cols-3 xl:gap-10 justify-center items-center p-10 md:p-19">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-5 xl:grid-cols-3 xl:gap-10 justify-center items-center px-10 pt-10 pb-0 md:px-19 md:pt-19 md:pb-0">
         {player.map((index) => (
           <div
             key={index.id}
@@ -43,7 +43,7 @@ export default function Hof() {
             <img
               src={index.img}
               alt="hof-players"
-              className="rounded-xl xl:w-89 bg-gray-700 p-1 lg:w-95"
+              className="rounded-xl xl:w-85 bg-gray-700 p-1 lg:w-95"
             />
             <span className="absolute bottom-8 left-3 z-30 text-gray-700 text-xl font-bold font-bebas px-3 py-1 rounded-md">
               {index.title}

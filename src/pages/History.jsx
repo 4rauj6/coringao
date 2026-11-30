@@ -38,7 +38,7 @@ function History() {
         </div>
 
         <div
-          className="bg-gray-300 mt-20 flex flex-col justify-center items-center p-5 md:p-10 gap-6"
+          className="bg-gray-300 mt-20 flex flex-col justify-center items-center p-5 md:p-10 gap-15"
           ref={scrollToDiv}
         >
           <span className="text-3xl md:text-5xl max-w-[85%] self-center font-bebas">
@@ -54,7 +54,7 @@ function History() {
               alt="primeiros passos"
               className="rounded-md"
             />
-            <span>
+            <span className="font-barlow">
               Inspirados pela excursão do time inglês Corinthian-Casuals ao
               Brasil, cinco operários (Joaquim Ambrósio, Antônio Pereira, Rafael
               Perrone, Anselmo Corrêa e Carlos Silva) fundam o clube na Rua José
@@ -72,7 +72,7 @@ function History() {
               alt="primeiro paulista"
               className="rounded-md"
             />
-            <span>
+            <span className="font-barlow">
               {" "}
               o Corinthians comemora o aniversário do primeiro título de sua
               história. Em novembro de 1914, o Alvinegro venceu o Campos Elyseos
@@ -102,7 +102,7 @@ function History() {
               alt="primeiro paulista"
               className="rounded-md object-cover"
             />
-            <span>
+            <span className="font-barlow">
               Após anos de glórias, o Corinthians enfrentou anos complicados
               dentro de campo. Depois de mais de 22 anos sem conquistar o
               Campeonato Paulista, o Corinthians finalmente voltou a levantar a
@@ -123,7 +123,7 @@ function History() {
               alt="primeiro paulista"
               className="rounded-md object-cover"
             />
-            <span>
+            <span className="font-barlow">
               Assim como os fundadores do Timão disseram uma vez: o Corinthians
               é o time do povo. Durante as temporadas de 1982 até 1984, um
               movimento liderado por Dr.Socrátes, Casagrande e Wladimir
@@ -150,7 +150,7 @@ function History() {
               alt="primeiro paulista"
               className="rounded-md object-cover"
             />
-            <span>
+            <span className="font-barlow">
               O Corinthians conquistou pela primeira vez o Campeonato
               Brasileiro. Com Neto como um dos principais destaques, a equipe
               comandada por Nelsinho Baptista venceu o São Paulo por 1 a 0 na
@@ -172,7 +172,7 @@ function History() {
               alt="primeiro paulista"
               className="rounded-md object-cover"
             />
-            <span>
+            <span className="font-barlow">
               Em janeiro de 2000, o Corinthians participou da primeira edição do
               Mundial de Clubes organizado pela FIFA, no Brasil. A campanha do
               timão se iniciou contra o Raja Casablanca, vencendo por 2 x 0.{" "}
@@ -186,6 +186,64 @@ function History() {
               <br />O time contava com fortes estrelas como: Ricardinho, Rincon,
               Luizão, Marcelinho, Vampeta, Dida e Edilson. O time era comandado
               por Oswaldo de Oliveira.
+            </span>
+          </div>
+
+          <div className="flex flex-col justify-center items-center gap-4">
+            <span className="font-bebas text-2xl">
+              A vergonha e a reconstrução do time do povo
+            </span>
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fplacar.com.br%2Fwp-content%2Fuploads%2F2023%2F11%2F2007_CORITHREBAIXADO_EV_GREXCORINTH48-1.jpg&f=1&nofb=1&ipt=0b0919f74f1a1d99329a001720674e6d5accc309c540d5486ddf0f784ec894ad&ipo=images"
+              alt="o rebaixamento"
+              className="rounded-md object-cover"
+            />
+            <span className="font-barlow">
+              No ano de 2007, o Corinthians vivia um dos seus piores momentos: o
+              primeiro rebaixamento. O timão fez um campeonato muito baixo em
+              todos os seus anos de existência e ao fim do campeonato não foi
+              capaz de se manter na elite do futebol brasileiro e sucumbiu
+              diante da sua torcida.
+            </span>
+
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.gazetaesportiva.com%2Fuploads%2Fimagem%2F2015%2F08%2F31%2F2008-1024x683.jpg&f=1&nofb=1&ipt=4fe255ef131c2dc5092feb72ddb3ce0f2a4619f78c711ea266fb6feb8c016c00&ipo=images"
+              alt="a reconstrução"
+              className="rounded-md object-cover"
+            />
+
+            <span className="font-barlow">
+              No ano seguinte, o SCCP entrou de cabeça firme no Brasileirão
+              Série B. Apoiados pela sua fiel torcida, o Corinthians ganhou o
+              folego e inspiração necessária para superar as críticas e seguiu
+              em frente na competição. <br />
+              <br /> Ao fim dela, o time do povo se consagrou pela primeira vez
+              (e única) campeão da Série B brasileira. A campanha foi de longe a
+              melhor da história da competição. O time consquistou 85 pontos em
+              38. Isso demonstrou a força e dominância que o Corinthians teve
+              dentro da segunda divisão.
+            </span>
+          </div>
+
+          <div className="flex flex-col justify-center items-center gap-4">
+            <span className="font-bebas text-2xl">O retorno do gigante</span>
+            <img
+              src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flncimg.lance.com.br%2Fcdn-cgi%2Fimage%2Fwidth%3D950%2Cquality%3D75%2Cfit%3Dpad%2Cformat%3Dwebp%2Fuploads%2F2025%2F04%2Fimage_placeholder-1-aspect-ratio-512-320-224.jpg&f=1&nofb=1&ipt=a7917457e6d70ba95bd47a8e5391c9edf75852e2866a6f0b177555be300f1ea7&ipo=images"
+              alt="primeiro paulista"
+              className="rounded-md object-cover"
+            />
+            <span className="font-barlow">
+              2009 começou com um Corinthians embalado. Ronaldo Fenomêno era o
+              mais novo jogador do Timão e com isso, a fiel torcida tinha altas
+              expectativas sobre o bom desempenho do time. Os torcedores estavam
+              certos. Mesmo que o campeonato brasileiro não tenha sido
+              conquistado, o Corinthians teve um otimo desempenho em outras
+              competições como: o Campeonato Paulista (vencendo de forma
+              invicta) e a Copa do Brasil, que lhes deu acesso a Copa
+              Libertadores. <br />
+              <br /> O desempenho geral do time era incrivelmente acima da média
+              e com Ronaldo no ataque, o Corinthians tornou-se um time
+              extremamente letal.
             </span>
           </div>
         </div>

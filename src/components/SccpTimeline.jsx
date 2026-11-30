@@ -53,7 +53,7 @@ function SccpTimeline() {
     <section>
       <div className="flex flex-col justify-center items-center">
         <div
-          className=" timeline relative w-full h-full max-h-full p-7 touch-pan-y md:p-12 lg:p-17 xl:w-326"
+          className=" timeline relative w-full h-full max-h-full p-7 touch-pan-y md:p-12 lg:p-17 xl:max-w-330"
           onTouchStart={handleTouchStart}
           onTouchMove={handleMoves}
           onTouchEnd={handleTouchEnd}
