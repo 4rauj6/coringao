@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import SccpTimeline from "../components/SccpTimeline";
 import Hof from "../components/Hof";
+import TitlesHome from "../components/TitlesHome";
 
 function Homepage() {
   return (
@@ -101,6 +102,7 @@ function Homepage() {
         <h2 className="font-bebas text-white text-3xl self-center">
           Consquistas <span className="text-red-700">do timão</span>
         </h2>
+        <TitlesHome />
       </div>
     </section>
   );

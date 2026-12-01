@@ -27,6 +27,12 @@ body {
   text-shadow: none;
 }
 
+@media (max-width: 744px) {
+  .titles-grid {
+    padding: 80px;
+  }
+}
+
 @media (min-width: 712px) and (max-width: 720px) {
   .home-title {
     max-width: 400px;
