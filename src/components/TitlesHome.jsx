@@ -2,17 +2,17 @@ function TitlesHome() {
   const titlesData = [
     {
       img: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.verdazzo.com.br%2Fwp-content%2Fuploads%2F2020%2F08%2F2020-paulista.png&f=1&nofb=1&ipt=ed37f4affb42c569bab3e5b595cfef7691a82bc44e8941c5e697cc72dbc26470&ipo=images",
-      title: "Campeonato Paulista",
+      title: "Campeonato Paulista.",
       year: "1914, 1916, 1922-1924, 1928-1930, 1937-1939, 1941, 1951, 1952, 1977, 1979, 1982-1983, 1988, 1995, 1997, 1999, 2001, 2003, 2009, 2013, 2017-2019, 2025.",
     },
     {
       img: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftmssl.akamaized.net%2Fimages%2Ferfolge%2Fverybigquad%2F262.png%3Flm%3D1466586549&f=1&nofb=1&ipt=7b7f0d8a88f7640867db7bf5c1896228b211faf36b980513fd63252c1484934d&ipo=images",
-      title: "Campeonato Brasileiro",
+      title: "Campeonato Brasileiro.",
       year: "1990, 1998, 1999, 2005, 2011, 2015, 2017.",
     },
     {
       img: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.lDIt4UTPXR7y4gbh833MmwHaRz%3Fr%3D0%26pid%3DApi&f=1&ipt=8226b9a6e308ec95ee900abba34dfe961fae138f5b5098b948e658c500ee9e58&ipo=images",
-      title: "Taça Libertadores",
+      title: "CONMEBOL Libertadores da América.",
       year: "2012",
     },
   ];
