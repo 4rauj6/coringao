@@ -15,19 +15,24 @@ function TitlesHome() {
       title: "CONMEBOL Libertadores da América.",
       year: "2012",
     },
+    {
+      img: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F44%2F6c%2F15%2F446c1550119e1ed322b880b71f699423.png&f=1&nofb=1&ipt=4946038609427f99207e17f253f51f92ce957be98d45cfdc0c7fa1eb70b846e6&ipo=images",
+      title: "Mundial de clubes da FIFA",
+      year: "2000, 2012",
+    },
   ];
 
   return (
     <div className="flex flex-col justify-center items-center gap-5 p-15 py-10">
       {titlesData.map((titlesDisplay) => (
         <div
-          className="flex flex-col md:flex md:flex-row bg-white rounded-md p-5 lg:flex w-full lg:w-3xl xl:w-5xl min-h-60"
+          className="flex flex-col md:flex md:flex-row bg-white rounded-xl w-65 p-5 lg:flex md:w-full lg:w-3xl xl:w-5xl min-h-60"
           key={titlesDisplay.title}
         >
           <img
             src={titlesDisplay.img}
             alt={titlesDisplay.title}
-            className="object-contain md:w-60 lg:w-50 xl:w-67"
+            className="object-contain w-40 self-center md:w-47 lg:w-45 xl:w-49"
           />
           <div className="flex flex-col justify-start gap-2 py-3 lg:flex-1">
             <span className="text-black text-2xl md:text-3xl lg:text-xl xl:text-4xl font-bebas">

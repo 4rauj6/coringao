@@ -45,12 +45,12 @@ function Homepage() {
         </div>
       </div>
 
-      <div className="sccp-history w-full px-5 py-16 sm:px-8 sm:py-20 md:px-12 lg:px-17 xl:py-36">
+      <div className="sccp-history w-full px-7 py-16 sm:px-8 sm:py-20 md:px-12 lg:px-17 xl:py-36">
         <div className="relative mx-auto w-full max-w-292 overflow-hidden">
           <img
             src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.areavip.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Fsocrates-696x406.jpg&f=1&nofb=1&ipt=1031bc89c91194b3b46b93aaf478bf0e039655019dd54c907bb644dcca3a3f93&ipo=images"
             alt="Sócrates comemorando com a camisa do Corinthians"
-            className="history-card h-150 w-full rounded-md object-cover object-[45%_center] md:h-140 xl:h-155"
+            className="history-card h-150 w-full rounded-xl object-cover object-[45%_center] md:h-140 xl:h-155"
           />
 
           <div className="card-components absolute inset-0 flex flex-col justify-between md:justify-around xl:justify-between gap-10 p-6 sm:p-8 md:p-10 text-white font-bebas">
