@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import SccpTimeline from "../components/SccpTimeline";
 import Hof from "../components/Hof";
 import TitlesHome from "../components/TitlesHome";
 
@@ -50,7 +49,7 @@ function Homepage() {
           <img
             src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.areavip.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Fsocrates-696x406.jpg&f=1&nofb=1&ipt=1031bc89c91194b3b46b93aaf478bf0e039655019dd54c907bb644dcca3a3f93&ipo=images"
             alt="Sócrates comemorando com a camisa do Corinthians"
-            className="history-card h-150 w-full rounded-xl object-cover object-[45%_center] md:h-140 xl:h-155"
+            className="history-card h-150 w-full rounded-xl object-cover object-[45%_center] md:h-140 xl:h-185"
           />
 
           <div className="card-components absolute inset-0 flex flex-col justify-between md:justify-around xl:justify-between gap-10 p-6 sm:p-8 md:p-10 text-white font-bebas">
@@ -81,25 +80,15 @@ function Homepage() {
         </div>
       </div>
 
-      <div className="flex w-full flex-col items-center gap-1 py-12 xl:py-5 mb-30 text-white">
-        <h2 className="self-center text-4xl text-center font-bebas">
-          SCCP <br />{" "}
-          <span className="text-red-700 text-3xl">através da história</span>
-        </h2>
-        <div className="w-full min-w-0">
-          <SccpTimeline />
-        </div>
-      </div>
-
-      <div className="flex flex-col items-center justify-center gap-4 overflow-hidden py-16 bg-gray-200">
-        <h2 className="self-center text-3xl text-center font-bebas">
+      <div className="flex flex-col items-center justify-center gap-4 overflow-hidden bg-gray-200 pt-10">
+        <h2 className="self-center text-3xl xl:text-5xl text-center font-bebas">
           Hall da fama <span className="text-red-700">SCCP</span>
         </h2>
         <Hof />
       </div>
 
-      <div className="flex flex-col items-center justify-center gap-4 overflow-hidden py-15">
-        <h2 className="font-bebas text-white text-3xl self-center">
+      <div className="flex flex-col items-center justify-center gap-4 overflow-hidden pt-30 px-0">
+        <h2 className="font-bebas text-white text-3xl xl:text-5xl self-center">
           Consquistas <span className="text-red-700">do timão</span>
         </h2>
         <TitlesHome />

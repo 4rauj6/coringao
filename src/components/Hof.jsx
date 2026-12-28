@@ -44,7 +44,7 @@ export default function Hof() {
     },
     {
       id: 8,
-      img: "src/assets/00153691-591604914.jpg",
+      img: "dist/assets/00153691-591604914.jpg",
       title: "🇧🇷 | Antônio José",
       content: "Biro-Biro | VOL, MC",
     },
@@ -52,7 +52,7 @@ export default function Hof() {
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-5 xl:grid-cols-5 xl:gap-7 justify-center items-center px-10 pt-10 pb-0 md:px-19 md:pt-20 md:pb-0">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-5 xl:grid-cols-3 xl:gap-7 justify-center items-center px-10 pt-10 pb-0 md:px-19 md:pt-20 md:pb-0">
         {player.map((index) => (
           <div
             key={index.id}
@@ -62,11 +62,11 @@ export default function Hof() {
               <img
                 src={index.img}
                 alt="hof-players"
-                className="object-cover rounded-xl xl:w-70 p-1 lg:w-95"
+                className="object-cover rounded-xl xl:w-90 p-1 lg:w-95"
               />
               <div className="bg-linear-to-t from-white via-white/40 rounded-xl absolute inset-0 "></div>
             </div>
-            <span className="absolute bottom-8 left-3 z-30 text-gray-700 text-lg font-bold font-bebas px-3 py-1 rounded-md">
+            <span className="absolute bottom-8 left-3 z-30 text-gray-700 text-lg font-extrabold font-bebas px-3 py-1 rounded-md">
               {index.title}
             </span>
             <span className="absolute bottom-4  left-3 z-30 text-gray-700 text-sm font-normal font-barlow px-3 py-1 rounded-md">
